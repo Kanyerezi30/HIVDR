@@ -1,0 +1,211 @@
+{
+"Subtype":"A1",
+"Genes.Analysed":"IN,PR,RT",
+"data":[
+   {
+     "Drug.Class":"PI",
+     "Drug.Name":"fosamprenavir/r",
+     "Code":"FPV",
+     "Resistance.level":"Susceptible",
+     "score":0
+   },
+   {
+     "Drug.Class":"PI",
+     "Drug.Name":"indinavir/r",
+     "Code":"IDV",
+     "Resistance.level":"Susceptible",
+     "score":0
+   },
+   {
+     "Drug.Class":"PI",
+     "Drug.Name":"atazanavir/r",
+     "Code":"ATV",
+     "Resistance.level":"Susceptible",
+     "score":0
+   },
+   {
+     "Drug.Class":"PI",
+     "Drug.Name":"darunavir/r",
+     "Code":"DRV",
+     "Resistance.level":"Susceptible",
+     "score":0
+   },
+   {
+     "Drug.Class":"PI",
+     "Drug.Name":"lopinavir/r",
+     "Code":"LPV",
+     "Resistance.level":"Susceptible",
+     "score":0
+   },
+   {
+     "Drug.Class":"PI",
+     "Drug.Name":"nelfinavir",
+     "Code":"NFV",
+     "Resistance.level":"Susceptible",
+     "score":0
+   },
+   {
+     "Drug.Class":"PI",
+     "Drug.Name":"saquinavir/r",
+     "Code":"SQV",
+     "Resistance.level":"Susceptible",
+     "score":0
+   },
+   {
+     "Drug.Class":"PI",
+     "Drug.Name":"tipranavir/r",
+     "Code":"TPV",
+     "Resistance.level":"Susceptible",
+     "score":0
+   },
+   {
+     "Drug.Class":"NRTI",
+     "Drug.Name":"emtricitabine",
+     "Code":"FTC",
+     "Resistance.level":"High-Level Resistance",
+     "score":60
+   },
+   {
+     "Drug.Class":"NRTI",
+     "Drug.Name":"abacavir",
+     "Code":"ABC",
+     "Resistance.level":"Low-Level Resistance",
+     "score":25
+   },
+   {
+     "Drug.Class":"NRTI",
+     "Drug.Name":"didanosine",
+     "Code":"DDI",
+     "Resistance.level":"Low-Level Resistance",
+     "score":25
+   },
+   {
+     "Drug.Class":"NRTI",
+     "Drug.Name":"tenofovir",
+     "Code":"TDF",
+     "Resistance.level":"Susceptible",
+     "score":0
+   },
+   {
+     "Drug.Class":"NRTI",
+     "Drug.Name":"stavudine",
+     "Code":"D4T",
+     "Resistance.level":"Intermediate Resistance",
+     "score":30
+   },
+   {
+     "Drug.Class":"NRTI",
+     "Drug.Name":"zidovudine",
+     "Code":"AZT",
+     "Resistance.level":"Intermediate Resistance",
+     "score":50
+   },
+   {
+     "Drug.Class":"NRTI",
+     "Drug.Name":"lamivudine",
+     "Code":"3TC",
+     "Resistance.level":"High-Level Resistance",
+     "score":60
+   },
+   {
+     "Drug.Class":"NNRTI",
+     "Drug.Name":"doravirine",
+     "Code":"DOR",
+     "Resistance.level":"Susceptible",
+     "score":0
+   },
+   {
+     "Drug.Class":"NNRTI",
+     "Drug.Name":"efavirenz",
+     "Code":"EFV",
+     "Resistance.level":"Intermediate Resistance",
+     "score":55
+   },
+   {
+     "Drug.Class":"NNRTI",
+     "Drug.Name":"etravirine",
+     "Code":"ETR",
+     "Resistance.level":"Low-Level Resistance",
+     "score":20
+   },
+   {
+     "Drug.Class":"NNRTI",
+     "Drug.Name":"nevirapine",
+     "Code":"NVP",
+     "Resistance.level":"High-Level Resistance",
+     "score":75
+   },
+   {
+     "Drug.Class":"NNRTI",
+     "Drug.Name":"rilpivirine",
+     "Code":"RPV",
+     "Resistance.level":"Low-Level Resistance",
+     "score":25
+   },
+   {
+     "Drug.Class":"INSTI",
+     "Drug.Name":"bictegravir",
+     "Code":"BIC",
+     "Resistance.level":"High-Level Resistance",
+     "score":90
+   },
+   {
+     "Drug.Class":"INSTI",
+     "Drug.Name":"dolutegravir",
+     "Code":"DTG",
+     "Resistance.level":"High-Level Resistance",
+     "score":80
+   },
+   {
+     "Drug.Class":"INSTI",
+     "Drug.Name":"elvitegravir",
+     "Code":"EVG",
+     "Resistance.level":"High-Level Resistance",
+     "score":140
+   },
+   {
+     "Drug.Class":"INSTI",
+     "Drug.Name":"raltegravir",
+     "Code":"RAL",
+     "Resistance.level":"High-Level Resistance",
+     "score":120
+   },
+   {
+     "Drug.Class":"INSTI",
+     "Drug.Name":"cabotegravir",
+     "Code":"CAB",
+     "Resistance.level":"High-Level Resistance",
+     "score":90
+   }
+ ],
+ "HIVDR.Mutations.above.20":{
+   "pi.above.20":"",
+   "nrti.above.20":"E44D(99.2%),M184V(99.9%),T215F(95.2%)",
+   "nnrti.above.20":"G190A(99.9%),K101H(100.0%),V179T(98.5%)",
+   "insti.above.20":"E138K(100.0%),G118R(100.0%),L74M(99.8%),T66I(100.0%)"
+ },
+ "HIVDR.Mutations.below.20":{
+   "pi.below.20":"",
+   "nrti.below.20":"",
+   "nnrti.below.20":"",
+   "insti.below.20":""
+ },
+ "comments":{
+ "rt":{
+   "nnrti":"G190A is a non-polymorphic mutation that causes high-level resistance to NVP and intermediate resistance to EFV. It does not significantly reduce susceptibility to RPV, ETR, or DOR.|K101H is a non-polymorphic accessory mutation selected by NVP, EFV and ETR. When present with other NNRTI-resistance mutations, it contributes reduces susceptibility to these NNRTIs.|V179T is a rare non-polymorphic accessory mutation occasionally selected in persons receiving NNRTIs. It is associated with minimal, if any, reduction in ETR and RPV susceptibility.",
+   "nrti":"E44D is a relatively non-polymorphic accessory mutation; E44A is a nonpolymorphic accessory mutation. Each usually occurs with multiple TAMs.|M184V/I cause high-level in vitro resistance to 3TC and FTC and low/intermediate resistance to ABC (3-fold reduced susceptibility). M184V/I are not contraindications to continued treatment with 3TC or FTC because they increase susceptibility to AZT and TDF and are associated with clinically significant reductions in HIV-1 replication. M184V/I causes a 5-fold reduction in islatravir susceptibility of uncertain clinical significance.|T215Y/F are TAMs that causes intermediate/high-level resistance to AZT and potentially low-level resistance to ABC and TDF. The presence of ≥2 TAMs appears to reduce islatravir susceptibility but the impact of individual TAMs is not known."
+ },
+ "pi":{
+   "major":"",
+   "accessory":""
+ },
+ "insti":{
+   "major":"E138K/A/T are common nonpolymorphic accessory resistance mutations selected in patients receiving RAL, EVG, CAB, and DTG. Alone they do not reduce INSTI susceptibility. However, they contribute to reduced susceptibility in combination with other mutations particularly those at position 118 and 148.|G118R is a nonpolymorphic mutation reported in a significant proportion of persons with VF and emergent HIVDR in persons receiving a DTG-containing regimen. It has occasionally been reported in persons receiving other INSTIs. It is associated with an approximately 9-fold reduced susceptibility to DTG and CAB and 3 fold reduced susceptibility to BIC.|T66A/I are nonpolymorphic mutations selected by DTG usually in combination with G118R. They were previously selected by RAL and EVG. T66A/I reduce EVG susceptibility 5-10-fold but have minimal effect on other INSTIs.",
+   "accessory":"L74M is a common polymorphic INSTI-resistance mutation. It has a prevalence between 1% and 5% among INSTI-naïve persons depending on subtype. It appears to be selected by each of the INSTIs. Alone it does not reduce INSTI susceptibility. However, in combination with other INSTI-resistance mutations, it contributes reduced susceptibility to each of the INSTIs."
+ }
+},
+ "runDetails":{
+   "amplified": true,
+   "testDate":"2026-03-03 08:50:20"
+  }
+}
