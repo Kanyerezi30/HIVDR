@@ -4,7 +4,7 @@
 ## @Inputs: Json
 ## @Outputs: google sheet
 
-grep "Resistance.level" $1  | cut -f2 -d":" | sed 's/"//g; s/,//' | sed -z 's/\n/\t/g; s/\t$/\n/' > resistance.csv
-grep above $1 | tail +2 | cut -f2 -d":" | sed 's/""/NA/; s/"//g; s/,$//' | sed -z 's/\n/\t/g; s/\t$/\n/' > mutations.csv
+grep "Resistance.level" $1  | cut -f2 -d":" | sed 's/"//g; s/,//' | sed -z 's/\n/\t/g; s/\t$/\n/' >> resistance.csv
+grep above $1 | tail +2 | cut -f2 -d":" | sed 's/""/NA/; s/"//g; s/,$//' | sed -z 's/\n/\t/g; s/\t$/\n/' >> mutations.csv
 
-echo $1 | awk -F"/" '{print $NF}'  | sed 's/.json//' > id.csv
+echo $1 | awk -F"/" '{print $NF}'  | sed 's/.json//' >> id.csv
