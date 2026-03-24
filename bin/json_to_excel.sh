@@ -10,3 +10,5 @@ grep above $1 | tail +2 | cut -f2 -d":" | sed 's/""/NA/; s/"//g; s/,$//' | sed -
 echo $1 | awk -F"/" '{print $NF}'  | sed 's/.json//' > id.csv
 
 paste -d"\t" id.csv mutations.csv resistance.csv >> fin.csv 
+
+python bin/create_excel.py
